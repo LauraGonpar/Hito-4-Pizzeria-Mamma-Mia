@@ -1,3 +1,6 @@
+Buenas tardes profesor, traté de comunicarme por Slack para ver la posibilidad de prorroga para la entrega ya que estuve toda la semana con cambio de casa y la verdad no me había dado tiempo de hacer el Hito. Disculpe por la demora.
+
+
 Pizzería Mamma Mía 🍕
 
 En este Hito número 4 empleamos el consumo de apis para renderizar los componentes, ademas tambien se necesita el levantar un servidor de donde se consume la informacion
